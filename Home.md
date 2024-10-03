@@ -12,4 +12,6 @@
 
 ## Database Schema
 
+https://github.com/kalivancleave/RentAPet/wiki/Database-Schema
+
 
